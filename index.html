@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Persona — Big Five Personality Assessment</title>
+  <meta name="description" content="Discover your personality with our research-informed Big Five (OCEAN) assessment. Understand your traits, strengths, and growth areas. Free, private, and educational.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="stylesheet" href="css/assessment.css">
+  <link rel="stylesheet" href="css/results.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="nav-header" id="site-header">
+    <nav class="container">
+      <a class="nav-logo" href="#home" aria-label="Persona Home">Persona</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" data-nav="home">Home</a></li>
+        <li><a href="#how-it-works" data-nav="how-it-works">How It Works</a></li>
+        <li><a href="#about" data-nav="about">About</a></li>
+        <li><a href="#privacy" data-nav="privacy">Privacy</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn-icon theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="btn-icon nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content">
+
+    <!-- ==================== HOME PAGE ==================== -->
+    <section class="page active" id="page-home">
+      <!-- Hero -->
+      <div class="hero" id="hero-section">
+        <div class="container">
+          <h1 class="hero-title">Discover Your<br>Personality</h1>
+          <p class="hero-subtitle">Explore your unique personality traits through our research-informed assessment based on the Big Five model — the most widely accepted framework in personality psychology.</p>
+          <div class="hero-cta">
+            <button class="btn btn-primary btn-lg" id="cta-start">Start Assessment</button>
+            <a class="btn btn-secondary btn-lg" href="#how-it-works" id="cta-learn">Learn How It Works</a>
+          </div>
+          <div class="hero-meta">
+            <span class="hero-meta-item">✦ 50 Questions</span>
+            <span class="hero-meta-item">✦ ~10 Minutes</span>
+            <span class="hero-meta-item">✦ Free & Private</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- What This Measures -->
+      <div class="section" id="features-section">
+        <div class="container">
+          <h2 class="section-title">What This Assessment Measures</h2>
+          <p class="section-subtitle">The Big Five model measures five broad dimensions of personality, each representing a spectrum of traits and tendencies.</p>
+          <div class="features-grid">
+            <div class="card feature-card" data-dimension="openness">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+              </div>
+              <h3>Openness</h3>
+              <p>Your receptiveness to new experiences, ideas, creativity, and intellectual curiosity.</p>
+            </div>
+            <div class="card feature-card" data-dimension="conscientiousness">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              </div>
+              <h3>Conscientiousness</h3>
+              <p>Your tendency toward organization, dependability, self-discipline, and goal-directed behavior.</p>
+            </div>
+            <div class="card feature-card" data-dimension="extraversion">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <h3>Extraversion</h3>
+              <p>Your orientation toward social engagement, assertiveness, positive emotions, and energy.</p>
+            </div>
+            <div class="card feature-card" data-dimension="agreeableness">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </div>
+              <h3>Agreeableness</h3>
+              <p>Your inclination toward cooperation, trust, empathy, and consideration of others.</p>
+            </div>
+            <div class="card feature-card" data-dimension="stability">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h3>Emotional Stability</h3>
+              <p>Your resilience to stress, emotional steadiness, and ability to manage negative emotions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- About the Assessment -->
+      <div class="section section-alt" id="info-section">
+        <div class="container">
+          <h2 class="section-title">About This Assessment</h2>
+          <div class="info-grid">
+            <div class="info-card">
+              <div class="info-icon" aria-hidden="true">⏱</div>
+              <h3>~10 Minutes</h3>
+              <p>Complete the assessment at your own pace. Most people finish in under 10 minutes.</p>
+            </div>
+            <div class="info-card">
+              <div class="info-icon" aria-hidden="true">📋</div>
+              <h3>50 Questions</h3>
+              <p>Carefully selected items measuring five core personality dimensions.</p>
+            </div>
+            <div class="info-card">
+              <div class="info-icon" aria-hidden="true">📊</div>
+              <h3>Detailed Results</h3>
+              <p>Receive scores, charts, personalized interpretations, and development suggestions.</p>
+            </div>
+            <div class="info-card">
+              <div class="info-icon" aria-hidden="true">🔒</div>
+              <h3>100% Private</h3>
+              <p>All processing happens in your browser. No data is sent to any server.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Disclaimer -->
+      <div class="section">
+        <div class="container container-narrow">
+          <div class="disclaimer">
+            <p><strong>Important:</strong> This assessment is designed for personal insight and educational purposes. It is not a clinical diagnostic instrument. For professional psychological evaluation, please consult a licensed psychologist or mental health professional.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom CTA -->
+      <div class="section cta-section">
+        <div class="container text-center">
+          <h2>Ready to Explore Your Personality?</h2>
+          <p class="section-subtitle">Begin your self-discovery journey with our research-informed assessment.</p>
+          <button class="btn btn-primary btn-lg" id="cta-start-bottom">Start the Assessment</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== HOW IT WORKS PAGE ==================== -->
+    <section class="page" id="page-how-it-works">
+      <div class="section">
+        <div class="container container-narrow">
+          <h1 class="page-title">How It Works</h1>
+          <p class="page-subtitle">A simple, straightforward process to explore your personality.</p>
+
+          <div class="steps">
+            <div class="step">
+              <div class="step-number">1</div>
+              <div class="step-content">
+                <h3>Answer the Questions</h3>
+                <p>Respond to 50 statements about your thoughts, feelings, and behaviors. Rate each on a 5-point scale from Strongly Disagree to Strongly Agree. There are no right or wrong answers — just respond honestly based on how you typically think and act.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-number">2</div>
+              <div class="step-content">
+                <h3>Your Responses Are Scored</h3>
+                <p>Each question is mapped to one of five personality dimensions. Some items are reverse-scored to account for question wording. Your responses are converted to a 0–100 scale for each dimension, giving you a clear picture of where you fall on each trait spectrum.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-number">3</div>
+              <div class="step-content">
+                <h3>Receive Your Results</h3>
+                <p>View your personalized personality profile with detailed scores, visual charts, strength and challenge analysis, communication and work preference insights, and practical growth suggestions. Download your results as a PDF or print them for future reference.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top: var(--space-10);">
+            <h3>The Big Five Framework</h3>
+            <p>This assessment is based on the Big Five personality model (also known as the OCEAN model or Five-Factor Model), which is the most widely accepted and extensively researched framework in personality psychology. It measures five broad dimensions:</p>
+            <ul>
+              <li><strong>Openness to Experience</strong> — Creativity, curiosity, and openness to new ideas</li>
+              <li><strong>Conscientiousness</strong> — Organization, dependability, and self-discipline</li>
+              <li><strong>Extraversion</strong> — Sociability, assertiveness, and positive emotionality</li>
+              <li><strong>Agreeableness</strong> — Cooperation, trust, and empathy</li>
+              <li><strong>Emotional Stability</strong> — Emotional resilience and stress tolerance (inverse of Neuroticism)</li>
+            </ul>
+            <p>Each dimension represents a spectrum. Scoring higher or lower on any dimension is neither inherently good nor bad — each position comes with its own strengths and challenges.</p>
+          </div>
+
+          <div class="card" style="margin-top: var(--space-6);">
+            <h3>Scoring Methodology</h3>
+            <p>Your score on each dimension is calculated as follows:</p>
+            <ol>
+              <li>10 questions are assigned to each of the five personality dimensions.</li>
+              <li>Some questions are reverse-scored. For these items, your response is inverted (e.g., 1 becomes 5, 2 becomes 4) to ensure consistency.</li>
+              <li>The corrected responses for each dimension are summed, giving a raw score ranging from 10 to 50.</li>
+              <li>The raw score is then normalized to a 0–100 scale for easy interpretation.</li>
+            </ol>
+            <p>The same answers will always produce the same results. No randomness is involved in scoring.</p>
+          </div>
+
+          <div class="text-center" style="margin-top: var(--space-10);">
+            <button class="btn btn-primary btn-lg" id="cta-start-how">Start the Assessment</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ASSESSMENT PAGE ==================== -->
+    <section class="page" id="page-assessment">
+      <div class="assessment-container">
+        <div class="assessment-header" id="assessment-header">
+          <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Assessment progress">
+            <div class="progress-fill" id="assessment-progress-bar"></div>
+          </div>
+          <div class="progress-info">
+            <span id="assessment-progress-text">Question 1 of 50</span>
+            <span id="assessment-percentage">0% complete</span>
+          </div>
+        </div>
+
+        <div class="question-card" id="question-card">
+          <p class="question-number" id="question-number">Question 1</p>
+          <h2 class="question-text" id="question-text">Loading question...</h2>
+          <div class="likert-group" id="likert-scale" role="radiogroup" aria-label="Rate how much you agree or disagree">
+            <label class="likert-option" data-value="1">
+              <input type="radio" name="response" value="1">
+              <span class="likert-circle">1</span>
+              <span class="likert-label">Strongly Disagree</span>
+            </label>
+            <label class="likert-option" data-value="2">
+              <input type="radio" name="response" value="2">
+              <span class="likert-circle">2</span>
+              <span class="likert-label">Disagree</span>
+            </label>
+            <label class="likert-option" data-value="3">
+              <input type="radio" name="response" value="3">
+              <span class="likert-circle">3</span>
+              <span class="likert-label">Neutral</span>
+            </label>
+            <label class="likert-option" data-value="4">
+              <input type="radio" name="response" value="4">
+              <span class="likert-circle">4</span>
+              <span class="likert-label">Agree</span>
+            </label>
+            <label class="likert-option" data-value="5">
+              <input type="radio" name="response" value="5">
+              <span class="likert-circle">5</span>
+              <span class="likert-label">Strongly Agree</span>
+            </label>
+          </div>
+          <p class="validation-message" id="validation-message" hidden>Please select a response before continuing.</p>
+        </div>
+
+        <div class="assessment-nav">
+          <button class="btn btn-secondary" id="btn-prev" disabled aria-label="Go to previous question">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
+            Previous
+          </button>
+          <button class="btn btn-primary" id="btn-next" aria-label="Go to next question">
+            Next
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RESULTS PAGE ==================== -->
+    <section class="page" id="page-results">
+      <div class="container results-container">
+        <div class="results-header">
+          <h1 class="page-title">Your Personality Profile</h1>
+          <p class="results-date">Results generated on <span id="results-date"></span></p>
+          <div class="results-actions">
+            <button class="btn btn-primary" id="btn-download-pdf">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download PDF
+            </button>
+            <button class="btn btn-secondary" id="btn-print">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              Print
+            </button>
+            <button class="btn btn-ghost" id="btn-retake">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+              Retake Assessment
+            </button>
+          </div>
+        </div>
+
+        <!-- Score Overview -->
+        <div class="results-overview" id="results-overview">
+          <!-- Dynamically populated by app.js with 5 score cards -->
+        </div>
+
+        <!-- Charts -->
+        <div class="charts-section">
+          <div class="card chart-container">
+            <h3>Score Overview</h3>
+            <canvas id="bar-chart-canvas"></canvas>
+          </div>
+          <div class="card chart-container">
+            <h3>Personality Profile</h3>
+            <div id="radar-chart-svg"></div>
+          </div>
+        </div>
+
+        <!-- Dimension Details -->
+        <h2 class="section-title" style="margin-top: var(--space-12);">Detailed Analysis</h2>
+        <div class="dimension-details" id="dimension-details">
+          <!-- Dynamically populated by app.js -->
+        </div>
+
+        <!-- Profile -->
+        <div id="profile-section">
+          <!-- Dynamically populated by app.js -->
+        </div>
+
+        <!-- Recommendations -->
+        <div id="recommendations-section">
+          <!-- Dynamically populated by app.js -->
+        </div>
+
+        <!-- Disclaimer -->
+        <div class="disclaimer" style="margin-top: var(--space-10); margin-bottom: var(--space-10);">
+          <p><strong>Disclaimer:</strong> This assessment is designed for personal insight and educational purposes. It is not a clinical diagnostic instrument. The results should not be used as a substitute for professional psychological evaluation. For clinical assessment, please consult a licensed psychologist or mental health professional.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PRIVACY PAGE ==================== -->
+    <section class="page" id="page-privacy">
+      <div class="section">
+        <div class="container container-narrow">
+          <h1 class="page-title">Privacy</h1>
+          <p class="page-subtitle">Your data stays with you. Here's exactly how we handle your information.</p>
+
+          <div class="card" style="margin-top: var(--space-8);">
+            <h3>🔒 No Data Collection</h3>
+            <p>This application does not collect, transmit, or store any personal information on any server. There is no backend, no database, and no analytics tracking.</p>
+          </div>
+
+          <div class="card" style="margin-top: var(--space-4);">
+            <h3>💻 Browser-Only Processing</h3>
+            <p>All assessment processing — including scoring, interpretation, and result generation — happens entirely within your web browser. Your responses never leave your device.</p>
+          </div>
+
+          <div class="card" style="margin-top: var(--space-4);">
+            <h3>📦 Local Storage</h3>
+            <p>Your assessment progress and results are saved in your browser's local storage so you can resume an incomplete assessment or revisit your results. This data is stored only on your device and can be cleared at any time through your browser settings or by using the "Retake Assessment" option.</p>
+          </div>
+
+          <div class="card" style="margin-top: var(--space-4);">
+            <h3>👤 No Account Required</h3>
+            <p>No registration, login, email address, or any personally identifiable information is required to use this assessment.</p>
+          </div>
+
+          <div class="card" style="margin-top: var(--space-4);">
+            <h3>🍪 No Cookies or Tracking</h3>
+            <p>This website does not use cookies, fingerprinting, or any tracking technologies. No third-party analytics services are integrated.</p>
+          </div>
+
+          <div class="card" style="margin-top: var(--space-4);">
+            <h3>📄 PDF Export</h3>
+            <p>If you choose to download your results as a PDF, the document is generated entirely in your browser and saved directly to your device. No data is sent to any server during this process.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT PAGE ==================== -->
+    <section class="page" id="page-about">
+      <div class="section">
+        <div class="container container-narrow">
+          <h1 class="page-title">About & Methodology</h1>
+          <p class="page-subtitle">Understanding the science and limitations behind this assessment.</p>
+
+          <div class="card" style="margin-top: var(--space-8);">
+            <h3>The Big Five Model</h3>
+            <p>The Big Five personality model (also called the Five-Factor Model or OCEAN model) is the most widely accepted and extensively researched framework in personality psychology. Developed through decades of factor-analytic research, it identifies five broad dimensions that comprehensively describe human personality variation.</p>
+            <p>These five dimensions — Openness to Experience, Conscientiousness, Extraversion, Agreeableness, and Neuroticism (here presented as Emotional Stability) — have been replicated across cultures, languages, and age groups, making them one of the most robust findings in psychological science.</p>
+          </div>
+
+          <div class="card" style="margin-top: var(--space-4);">
+            <h3>Our Item Pool</h3>
+            <p>The questions in this assessment are adapted from the International Personality Item Pool (IPIP), a public-domain collection of personality measurement items. The IPIP was developed by Lewis Goldberg and colleagues to provide freely available personality assessment tools.</p>
+            <p>We use 50 items (10 per dimension) selected and adapted for clarity and reliability. Both positively and negatively worded items are included to reduce response bias.</p>
+          </div>
+
+          <div class="card" style="margin-top: var(--space-4);">
+            <h3>Limitations</h3>
+            <p>Please keep the following in mind when interpreting your results:</p>
+            <ul>
+              <li>This is a <strong>self-report assessment</strong> for informational and self-reflection purposes. It is not a clinically validated diagnostic instrument.</li>
+              <li>Self-report assessments are subject to response biases, including social desirability bias and acquiescence bias.</li>
+              <li>A 50-item questionnaire provides a useful overview but has lower reliability than longer, professionally administered instruments (e.g., NEO-PI-R with 240 items).</li>
+              <li>Personality is complex and multifaceted. No single assessment can fully capture the richness of an individual's character.</li>
+              <li>Scores reflect tendencies and preferences, not fixed or unchangeable traits.</li>
+              <li>Results should not be used for hiring decisions, clinical diagnosis, or any high-stakes purpose.</li>
+            </ul>
+          </div>
+
+          <div class="card" style="margin-top: var(--space-4);">
+            <h3>References</h3>
+            <ul>
+              <li>Goldberg, L. R. (1992). The development of markers for the Big-Five factor structure. <em>Psychological Assessment, 4</em>(1), 26–42.</li>
+              <li>John, O. P., & Srivastava, S. (1999). The Big Five trait taxonomy. <em>Handbook of personality: Theory and research, 2</em>, 102–138.</li>
+              <li>International Personality Item Pool. (2023). <em>A Scientific Collaboratory for the Development of Advanced Measures of Personality Traits</em>. https://ipip.ori.org/</li>
+              <li>Costa, P. T., & McCrae, R. R. (1992). <em>Revised NEO Personality Inventory (NEO-PI-R) and NEO Five-Factor Inventory (NEO-FFI) professional manual</em>. Odessa, FL: Psychological Assessment Resources.</li>
+            </ul>
+          </div>
+
+          <div class="text-center" style="margin-top: var(--space-10);">
+            <button class="btn btn-primary btn-lg" id="cta-start-about">Start the Assessment</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="nav-logo">Persona</span>
+          <p>A research-informed personality assessment for self-reflection and personal insight.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#privacy">Privacy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Persona. For educational and self-reflection purposes only. Not a clinical diagnostic tool.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modal-overlay" hidden>
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-body" id="modal-body"></p>
+      <div class="modal-actions" id="modal-actions"></div>
+    </div>
+  </div>
+
+  <!-- TOAST CONTAINER -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- SCRIPTS -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+/* Layout */
+.assessment-container {
+  max-width: var(--container-narrow);
+  margin: 0 auto;
+  padding: var(--space-8) var(--space-6);
+}
+
+/* Header */
+.assessment-header {
+  position: sticky;
+  top: 64px; /* below nav header */
+  background-color: rgba(var(--color-bg), 0.95);
+  padding-block: var(--space-4);
+  z-index: 10;
+  margin-bottom: var(--space-8);
+}
+@supports (backdrop-filter: blur(8px)) {
+  .assessment-header {
+    background-color: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(8px);
+  }
+  [data-theme='dark'] .assessment-header {
+    background-color: rgba(15, 17, 23, 0.8);
+  }
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+/* Question Card */
+.question-card {
+  text-align: center;
+  padding: var(--space-12) var(--space-8);
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.question-number {
+  font-size: var(--text-sm);
+  color: var(--color-text-tertiary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+  margin-bottom: var(--space-4);
+}
+
+.question-text {
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  line-height: var(--leading-relaxed);
+  margin-bottom: var(--space-10);
+  color: var(--color-text);
+}
+
+/* Likert Scale */
+.likert-group {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: var(--space-4);
+  margin: 0 auto;
+}
+
+.likert-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+  transition: all var(--transition-base);
+  width: 80px;
+}
+
+.likert-option input[type='radio'] {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.likert-circle {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-full);
+  border: 2px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: var(--text-lg);
+  color: var(--color-text-secondary);
+  transition: all var(--transition-base);
+  background-color: var(--color-surface);
+}
+
+.likert-label {
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+  margin-top: var(--space-3);
+  text-align: center;
+  line-height: 1.2;
+  transition: color var(--transition-base);
+}
+
+.likert-option:hover .likert-circle {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.likert-option.selected .likert-circle {
+  background-color: var(--color-primary);
+  color: var(--color-primary-text);
+  border-color: var(--color-primary);
+  transform: scale(1.1);
+  box-shadow: var(--shadow-md);
+}
+.likert-option.selected .likert-label {
+  color: var(--color-text);
+  font-weight: 500;
+}
+
+.likert-option:focus-within .likert-circle {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+.validation-message {
+  color: var(--color-agreeableness);
+  font-size: var(--text-sm);
+  margin-top: var(--space-6);
+  animation: fadeIn var(--transition-fast) forwards;
+}
+
+/* Nav */
+.assessment-nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: var(--space-8);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--color-border);
+}
+
+/* Transitions */
+.question-enter { animation: slideInFromRight 400ms forwards cubic-bezier(0.16, 1, 0.3, 1); }
+.question-exit { animation: slideOutToLeft 400ms forwards cubic-bezier(0.16, 1, 0.3, 1); position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; }
+
+.question-enter-reverse { animation: slideInFromLeft 400ms forwards cubic-bezier(0.16, 1, 0.3, 1); }
+.question-exit-reverse { animation: slideOutToRight 400ms forwards cubic-bezier(0.16, 1, 0.3, 1); position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; }
+
+@keyframes slideInFromRight {
+  from { opacity: 0; transform: translateX(40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes slideOutToLeft {
+  from { opacity: 1; transform: translateX(0); }
+  to { opacity: 0; transform: translateX(-40px); }
+}
+@keyframes slideInFromLeft {
+  from { opacity: 0; transform: translateX(-40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes slideOutToRight {
+  from { opacity: 1; transform: translateX(0); }
+  to { opacity: 0; transform: translateX(40px); }
+}

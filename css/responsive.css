@@ -1,0 +1,128 @@
+/* Breakpoints */
+
+/* Large screens down to 1200px */
+@media (max-width: 1200px) {
+  .features-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .results-overview {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Tablets down to 1024px */
+@media (max-width: 1024px) {
+  .charts-section {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Tablets down to 768px */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: var(--text-4xl);
+  }
+  .hero-subtitle {
+    font-size: var(--text-lg);
+  }
+
+  .section {
+    padding-block: var(--section-py-mobile);
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .results-overview {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-cta {
+    flex-direction: column;
+  }
+  .hero-cta .btn {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  /* Navigation Mobile */
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    width: 100%;
+    background-color: var(--color-surface);
+    flex-direction: column;
+    padding: var(--space-4) var(--space-6);
+    box-shadow: var(--shadow-md);
+    border-bottom: 1px solid var(--color-border);
+    gap: var(--space-4);
+  }
+
+  .nav-header.nav-open .nav-links {
+    display: flex;
+  }
+}
+
+/* Mobile down to 480px */
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: var(--text-3xl);
+  }
+
+  .hero-meta {
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .features-grid, .info-grid, .results-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .likert-group {
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+
+  .likert-option {
+    width: calc(33.333% - var(--space-2));
+  }
+  .likert-circle {
+    width: 44px;
+    height: 44px;
+    font-size: var(--text-base);
+  }
+  
+  .question-card {
+    padding: var(--space-8) var(--space-4);
+    min-height: 320px;
+  }
+  .question-text {
+    font-size: var(--text-xl);
+  }
+
+  .results-actions {
+    flex-direction: column;
+  }
+  .results-actions .btn {
+    width: 100%;
+  }
+
+  .dimension-detail-header h3 {
+    font-size: var(--text-lg);
+  }
+}
